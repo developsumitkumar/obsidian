@@ -4,24 +4,45 @@
     "type": "split",
     "children": [
       {
-        "id": "fbe4db60ccb9133a",
+        "id": "43fac5bf5c7401b0",
         "type": "tabs",
         "children": [
           {
-            "id": "f75418d58a1eba05",
+            "id": "db739833479b44c6",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "PROJECT/2. PAN Validation/NOTES _ PAN_Validation_Project.md",
+                "file": "Untitled 15.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "NOTES _ PAN_Validation_Project"
+              "title": "Untitled 15"
+            }
+          },
+          {
+            "id": "e72406d4ac3c2971",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "GIT Lessons & Notes/Level 12 - Real-World_Developer_Workflow.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Level 12 - Real-World_Developer_Workflow"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -83,7 +104,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 533.203125
+    "width": 464.15234375
   },
   "right": {
     "id": "6267657135389b67",
@@ -99,7 +120,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "SQL/3. SQL_JOINs_Reference.md",
+                "file": "GIT Lessons & Notes/Level 12 - Real-World_Developer_Workflow.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -174,8 +195,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300.94140625,
-    "collapsed": true
+    "width": 300.94140625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -188,55 +208,58 @@
       "bases:Create new base": false
     }
   },
-  "active": "f75418d58a1eba05",
+  "active": "e72406d4ac3c2971",
   "lastOpenFiles": [
-    "SQL/4.SQL_Window_Functions_Zomato_Hospital_Guide_Final.md",
-    "SQL/1. SQL Basic.md",
-    "SQL/YouTube Channels.md",
-    "Data Engineering/00 Roadmap.md",
-    "Data Engineering/000_Roadmap/Roadmap->.md",
-    "SQL/3. SQL_JOINs_Reference.md",
-    "SQL/Practice Websites.md",
-    "SQL/Project.md",
-    "SQL/Sub Query ASSIGNMENT 25 AUG.md",
-    "Data Engineering/01 . Data Architecture/1 Data Lake/1 Data Lake.md",
-    "Python/Python_Day1_Basics_Complete_Training_Guide_Final.md",
-    "Python/Untitled Python  Day 2 Operators & Type Conversion.md",
+    "GIT Lessons & Notes/Level 9 - CICD__Pipelines.md",
+    "GIT Lessons & Notes/Level 10 - Deployment.md",
+    "GIT Lessons & Notes/Level 11 - Git_Best_Practices.md",
+    "GIT Lessons & Notes/Level 12 - Real-World_Developer_Workflow.md",
+    "GIT Lessons & Notes/Level 6 - Merge__Conflicts.md",
+    "GIT Lessons & Notes/Level 3 - Branches.md",
+    "GIT Lessons & Notes/Level 2 - GitHub__Repositories.md",
+    "GIT Lessons & Notes/Level 0 - Before_Git.md",
+    "GIT Lessons & Notes/Git Learning Book - Index.md",
+    "Untitled 7.md",
+    "Untitled 8.md",
+    "Untitled 9.md",
+    "Untitled 15.md",
+    "Untitled 17.md",
+    "Untitled 16.md",
+    "Untitled 2.md",
+    "Untitled 1.md",
+    "Untitled 4.canvas",
+    "Untitled 4.md",
+    "Untitled 3.canvas",
+    "Untitled 3.md",
+    "Untitled 6.md",
+    "Untitled 14.md",
+    "Untitled 12.md",
+    "Untitled 11.md",
+    "Untitled 10.md",
+    "Untitled 5.md",
+    "Untitled 2.canvas",
+    "Untitled 1.canvas",
+    "RESUME.md",
+    "Untitled.canvas",
+    "Untitled.base",
     "Python/Python_Symbols_and_Operators_Cheat_Sheet.pdf",
-    "PySpark/pySpark.md",
-    "Data Engineering/01 . Data Architecture/4 Delta Lake/4.1 Delta lake Fundamentals/1 DML Statements (Data Manipulation Language)/4. MERGE (upsert).md",
-    "Data Engineering/01 . Data Architecture/4 Delta Lake/4.1 Delta lake Fundamentals/1 DML Statements (Data Manipulation Language)/3. DELETE — Remove Existing Rows.md",
-    "PROJECT/2. PAN Validation/NOTES _ PAN_Validation_Project.md",
-    "PROJECT/2. PAN Validation/PAN Card Validation in SQL - Scripts/Project Script.md",
+    "Azure Notes/Azure_Data_Engineering_Notes_Chapters_1_to_3.pdf",
+    "Azure Notes/attachments/Pasted image 20260927022228.png",
+    "Azure Notes/attachments/Pasted image 20260927013240.png",
     "PROJECT/2. PAN Validation/PAN Card Validation in SQL - Scripts/Problem Statement.pdf",
     "PROJECT/2. PAN Validation/PAN Card Validation in SQL - Scripts/PAN Number Validation - Problem Statement.pdf",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/10_CURSOR_WORKFLOW.md",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/09_AI_RULES.md",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/08_PHASE_7_POLISH.md",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/07_PHASE_6_ANALYTICS.md",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/06_PHASE_5_DATABRICKS.md",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/05_PHASE_4_AZURE_STORAGE.md",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/04_PHASE_3_PYSPARK_LOCAL.md",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/03_PHASE_2_INGESTION.md",
-    "PROJECT/1. FinVault_Data_Platform_Cursor_Docs/02_PHASE_1_APPLICATION.md",
-    "Azure Notes/Azure_Data_Engineering_Notes_Chapters_1_to_3.pdf",
-    "Azure Notes",
-    "Untitled.canvas",
-    "attachments/Azure_Data_Engineering_Notes_Chapters_1_to_3.docx",
+    "attachments/Pasted image 20261008200838.png",
+    "attachments/Pasted image 20261009090601.png",
+    "attachments/Pasted image 20261023103401.png",
+    "attachments/Pasted image 20261023103343.png",
+    "attachments/Pasted image 20261023080033.png",
+    "attachments/Pasted image 20261019235730.png",
+    "attachments/Pasted image 20261017201019.png",
+    "attachments/Pasted image 20261010075236.png",
+    "PROJECT/00 my git",
     "attachments",
-    "Azure_Data_Engineering_Notes_Chapters_1_to_3 1.docx",
-    "Azure_Data_Engineering_Notes_Chapters_1_to_3.docx",
-    "Untitled 1.canvas",
-    "Data Engineering/01 . Data Architecture/5 Bronze Silver Gold",
-    "Data Engineering/01 . Data Architecture/attachments/data-lake-architecture.png",
-    "Data Engineering/01 . Data Architecture/attachments/delta-lake-architecture.png",
-    "Data Engineering/01 . Data Architecture/attachments/data_lakehouse.png",
-    "Pipeline/LAKE/attachments/data-lake-architecture.png.png",
-    "Pipeline/LAKE/attachments/delta-lake-architecture.png.png",
-    "Pipeline/LAKE/attachments/ChatGPT Image Sep 20, 2026, 07_40_05 PM.png",
-    "Pipeline/LAKE/attachments/ChatGPT Image Sep 20, 2026, 07_39_04 PM.png",
-    "PROJECT/3. SQL_Mastery_Capstone_Project/attachments/Pasted image 20260914165737.png",
-    "PROJECT/3. SQL_Mastery_Capstone_Project/attachments/Pasted image 20260914161129.png",
-    "PROJECT/3. SQL_Mastery_Capstone_Project/attachments/Pasted image 20260914160810.png"
+    "senior_azure_data_engineer_takehome.docx",
+    "Azure Notes/attachments",
+    "Azure Notes"
   ]
 }
